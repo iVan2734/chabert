@@ -1,0 +1,10 @@
+# IDE
+.idea/
+.vscode/
+
+# build
+build/
+cmake-build-*/
+compile_commands.json
+
+# macOS
